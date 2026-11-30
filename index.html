@@ -117,19 +117,19 @@ body {
 
     <div class="menu">
 
-        <a href="#" onclick="+558582397716('Olá! Gostaria de solicitar informações sobre segunda via.'); return false;">
+        <a href="#" onclick="whatsapp('Olá! Gostaria de solicitar informações sobre segunda via.'); return false;">
             SEGUNDA VIA
         </a>
 
-        <a href="#" onclick="+558582397716('Olá! Gostaria de informações sobre negociação de débitos.'); return false;">
+        <a href="#" onclick="whatsapp('Olá! Gostaria de informações sobre negociação de débitos.'); return false;">
             NEGOCIAR DÉBITOS
         </a>
 
-        <a href="#" onclick="+558582397716('Olá! Gostaria de informações sobre religação.'); return false;">
+        <a href="#" onclick="whatsapp('Olá! Gostaria de informações sobre religação.'); return false;">
             RELIGAÇÃO
         </a>
 
-        <a href="#" onclick="+558582397716('Olá! Gostaria de falar com um atendente.'); return false;">
+        <a href="#" onclick="whatsapp('Olá! Gostaria de falar com um atendente.'); return false;">
             FALAR COM ATENDENTE
         </a>
 
@@ -157,16 +157,9 @@ body {
 </div>
 
 <script>
-// COLOQUE SEU NÚMERO AQUI
-// Exemplo: 5599999999999
-const numeroWhatsApp = "55DDDNUMERO";
+const numeroWhatsApp = "558582397716";
 
 function whatsapp(mensagem) {
-    if (numeroWhatsApp === "55DDDNUMERO") {
-        alert("Configure o número do WhatsApp no código.");
-        return;
-    }
-
     const link = "https://wa.me/" + numeroWhatsApp +
         "?text=" + encodeURIComponent(mensagem);
 
@@ -176,4 +169,5 @@ function whatsapp(mensagem) {
 
 </body>
 </html>
+
 
