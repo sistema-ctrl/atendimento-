@@ -4,8 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Atendimento Digital</title>
+<title>RGE Novo e Tecnológico</title>
 
 <style>
 * {
@@ -16,111 +15,93 @@
 
 body {
     font-family: Arial, sans-serif;
-    background: #f2f3f5;
-    padding: 15px;
+    background: #f5f5f5;
+    padding: 16px;
 }
 
 .container {
-    max-width: 480px;
+    max-width: 500px;
     margin: auto;
-    background: #fff;
-    padding: 15px;
+    background: white;
+    padding: 12px;
     border-radius: 10px;
 }
 
-/* LOGO */
 .logo {
     text-align: center;
-    padding: 20px 10px 25px;
+    padding: 22px 10px;
 }
 
-.marca {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 9px;
-}
-
-.cpfl {
-    color: #07549b;
-    font-size: 38px;
-    font-weight: bold;
-}
-
-.rge {
-    color: #ed2024;
-    font-size: 38px;
-    font-weight: bold;
+.logo h1 {
+    color: #e92227;
+    font-size: 25px;
 }
 
 .logo p {
-    font-size: 13px;
     color: #666;
-    margin-top: 8px;
+    margin-top: 7px;
+    font-size: 13px;
 }
 
-/* BOTÕES */
 .menu {
     display: flex;
     flex-direction: column;
-    gap: 19px;
-    margin-bottom: 25px;
+    gap: 18px;
+    margin: 12px 0 25px;
 }
 
 .menu a {
     display: block;
-    width: 100%;
     background: #ed2024;
     color: white;
     text-decoration: none;
     text-align: center;
-    padding: 14px 8px;
-    font-size: 14px;
+    padding: 15px 10px;
     border-radius: 4px;
+    font-size: 14px;
     transition: .3s;
 }
 
 .menu a:hover {
-    background: #c9181d;
+    background: #bd1519;
+    transform: scale(1.02);
 }
 
-/* BANNER */
 .banner {
-    background: linear-gradient(135deg, #142e3d, #087b83);
-    padding: 30px 18px;
-    text-align: center;
+    background: linear-gradient(135deg, #172e39, #087b83);
     color: white;
+    padding: 30px 15px;
     border-radius: 8px;
+    text-align: center;
 }
 
 .banner h2 {
-    font-size: 22px;
-    margin-bottom: 12px;
+    font-size: 21px;
+    margin-bottom: 10px;
 }
 
 .banner p {
     font-size: 14px;
-    line-height: 1.6;
+    line-height: 1.5;
 }
 
 .whatsapp {
     display: inline-block;
     background: #20bd61;
     color: white;
+    padding: 12px 25px;
     text-decoration: none;
-    padding: 13px 25px;
     border-radius: 25px;
+    margin-top: 17px;
     font-weight: bold;
-    margin-top: 18px;
 }
 
-/* RODAPÉ */
 .aviso {
-    text-align: center;
-    color: #777;
     font-size: 11px;
+    color: #777;
+    text-align: center;
+    padding: 18px 8px;
     line-height: 1.5;
-    padding: 20px 8px 5px;
 }
 </style>
 </head>
@@ -129,89 +110,68 @@ body {
 
 <div class="container">
 
-    <!-- LOGO -->
     <div class="logo">
-        <div class="marca">
-            <span class="cpfl">cpfl</span>
-            <span class="rge">rge</span>
-        </div>
-
-        <p>Atendimento digital independente</p>
+        <h1>RGE NOVO E TECNOLÓGICO</h1>
+        <p>Atendimento digital e suporte ao cliente</p>
     </div>
 
-    <!-- MENU -->
     <div class="menu">
 
-        <a href="#" onclick="enviarWhatsApp('Olá! Gostaria de informações sobre segunda via.'); return false;">
+        <a href="#" onclick="whatsapp('Olá! Gostaria de solicitar informações sobre segunda via.'); return false;">
             SEGUNDA VIA
         </a>
 
-        <a href="#" onclick="enviarWhatsApp('Olá! Gostaria de informações sobre negociação de débitos.'); return false;">
+        <a href="#" onclick="whatsapp('Olá! Gostaria de informações sobre negociação de débitos.'); return false;">
             NEGOCIAR DÉBITOS
         </a>
 
-        <a href="#" onclick="enviarWhatsApp('Olá! Gostaria de informações sobre religação.'); return false;">
+        <a href="#" onclick="whatsapp('Olá! Gostaria de informações sobre religação.'); return false;">
             RELIGAÇÃO
         </a>
 
-        <a href="#" onclick="enviarWhatsApp('Olá! Gostaria de falar com um atendente.'); return false;">
+        <a href="#" onclick="whatsapp('Olá! Gostaria de falar com um atendente.'); return false;">
             FALAR COM ATENDENTE
         </a>
 
     </div>
 
-    <!-- BANNER -->
     <div class="banner">
-
         <h2>Atendimento Digital</h2>
-
         <p>
-            Precisa de ajuda?
-            Entre em contato pelo WhatsApp
-            para receber informações e suporte.
+            Precisa de ajuda? Entre em contato pelo WhatsApp
+            e receba atendimento de forma prática.
         </p>
 
-        <a href="#"
-           class="whatsapp"
-           onclick="enviarWhatsApp('Olá! Preciso de atendimento.'); return false;">
-
+        <a class="whatsapp"
+           href="#"
+           onclick="whatsapp('Olá! Preciso de atendimento.'); return false;">
             FALAR PELO WHATSAPP
-
         </a>
-
     </div>
 
-    <!-- AVISO -->
     <div class="aviso">
-        Página de atendimento independente.
-        Não representa nem substitui os canais oficiais da CPFL RGE.
+        Atendimento independente. Esta página não representa
+        nem substitui os canais oficiais da concessionária RGE.
     </div>
 
 </div>
 
 <script>
-
-// CONFIGURE SEU WHATSAPP AQUI
+// COLOQUE SEU NÚMERO AQUI
 // Exemplo: 5599999999999
-
 const numeroWhatsApp = "55DDDNUMERO";
 
-function enviarWhatsApp(mensagem) {
-
+function whatsapp(mensagem) {
     if (numeroWhatsApp === "55DDDNUMERO") {
-        alert("O número de WhatsApp ainda não foi configurado.");
+        alert("Configure o número do WhatsApp no código.");
         return;
     }
 
-    const link = "https://wa.me/" +
-        numeroWhatsApp +
-        "?text=" +
-        encodeURIComponent(mensagem);
+    const link = "https://wa.me/" + numeroWhatsApp +
+        "?text=" + encodeURIComponent(mensagem);
 
     window.open(link, "_blank");
-
 }
-
 </script>
 
 </body>
